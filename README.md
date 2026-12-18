@@ -1,5 +1,7 @@
 # 📊 Sales Dashboard (Power BI)
 
+![Dashboard](dashboard.png)
+
 An interactive Sales Dashboard built in Power BI.
 
 ## Features
